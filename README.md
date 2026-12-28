@@ -40,7 +40,7 @@ Continuously developing practical skills in IT Support, Infrastructure Managemen
 
 ## 🤝 Connect With Me
 
-- LinkedIn: linkedin.com/in/anshika-bajpai-262b933a4
+- LinkedIn: https://www.linkedin.com/in/anshika-bajpai-262b933a4?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - Email: bajpaianshika94@gmail.com
 
 ---
